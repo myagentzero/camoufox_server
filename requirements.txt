@@ -1,0 +1,4 @@
+camoufox[geoip]==0.4.11
+fastapi==0.135.3
+playwright==1.53.0
+uvicorn==0.44.0

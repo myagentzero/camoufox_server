@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Claude Code
+.claude/
+
+# Playwright browser data
+user-data-dir/
+Profile/
+Default/
+
+# Project-specific runtime files
+*.service
